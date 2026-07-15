@@ -1,0 +1,19 @@
+cff-version: 1.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "nsP2 Peptide Prospecting"
+version: "1.0"
+date-released: "2026-07-14"
+type: software
+authors:
+  - family-names: "Nascimento da Silva"
+    given-names: "Luís Cláudio"
+abstract: "Target-oriented Python pipeline for prioritizing translated smORF-derived peptides as putative binders of the Chikungunya virus nsP2 protease domain."
+keywords:
+  - Chikungunya virus
+  - nsP2 protease
+  - smORF-derived peptides
+  - peptide docking
+  - genome mining
+  - antiviral scaffolds
+license: MIT
+repository-code: "https://github.com/Luiscnascimentodasilva/nsp2-peptide-prospecting"
